@@ -19,15 +19,14 @@ It has two main function:
  * Allow for specification of the date-matched data based on NA ratio and date range
 
 ###**Usage:**
-`/import/monstrum/Applications/R3.1.2/bin/R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "studyenroll" "diagnosis" "demographics" "newfranksummary" "exmotstate" "exmottrait"`
+`/import/monstrum/Applications/R3.1.2/bin/R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "project name" "date range" "input csv" "output csv" NA ratio "procedure"
 
-
-1. **Wolf Satterthwaite Repository** -- name of project on redcap Selkie server
-2. **1500** -- maximum date range allowed between the date provided and the date of data being pulled in days 
-3. **/import/monstrum/Users/adaldal/exmottrait_75.csv** -- CSV with a column of bblids and column of dates (yyyymmdd format) with no headers
-4. **/import/monstrum/Users/adaldal/dwexmottrait_75.csv** -- path and name of output CSV
-5. **.8** -- ratio of data to NAs (ex. .8 allows for data with NAs composing 20% or less of total amount of cells associated with the procedure)
-6. **demographics** -- procedure that needs to be pulled from Selkie and date-matched 
+1. **project name** -- name of project on redcap Selkie server
+2. **date range** -- maximum date range allowed between the date provided and the date of data being pulled in days 
+3. **input csv** -- CSV with a column of bblids and column of dates (yyyymmdd format) with no headers
+4. **output csv** -- path and name of output CSV
+5. **NA ratio** -- ratio of data to NAs (ex. .8 allows for data with NAs composing 20% or less of total amount of cells associated with the procedure)
+6. **procedure** -- procedure that needs to be pulled from Selkie and date-matched 
 
 
 **NOTE:** You must **ALWAYS** specify "demographics" as a procedure to be pulled; failing to do so will result in error and no ouput
