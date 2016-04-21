@@ -15,8 +15,8 @@ Wolf Satterthwaite Repository,******DAD9D4A4827D3C25123A073C30
 /import/monstrum2/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R
 
 It has two main function: 
- * Date-match clinical data to a user-provided date
- * Allow for specification of the data being pulled based on provided NA ratio and date range
+ * Date-match clinical data collected across Wolf/Satterthwaite studies and match to a user-provided date
+ * Allow for specification of the date-matched data based on NA ratio and date range
 
 ###**Usage:**
 `/import/monstrum/Applications/R3.1.2/bin/R --file=/import/monstrum/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/adaldal/exmottrait_75.csv" "/import/monstrum/Users/adaldal/dwexmottrait_75.csv" .8 "studyenroll" "diagnosis" "demographics" "newfranksummary" "exmotstate" "exmottrait"`
