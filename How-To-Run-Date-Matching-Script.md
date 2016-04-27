@@ -14,7 +14,7 @@ Wolf Satterthwaite Repository,******DAD9D4A4827D3C25123A073C30
 
 /import/monstrum2/Users/adaldal/collapse_redcap_data_across_forms_v3.4.R
 
-It has two main function: 
+It has two main functions: 
  * Date-match clinical data collected across Wolf/Satterthwaite studies and match to a user-provided date
  * Allow for specification of the date-matched data based on NA ratio and date range
 
